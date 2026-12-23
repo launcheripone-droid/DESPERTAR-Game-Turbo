@@ -3,7 +3,13 @@
 **Eslogan:** `AWAKEN YOUR POWER.`  
 **Paquete:** `com.despertar.gameturbo`  
 **Compatibilidad:** Android 10 (API 29) hasta Android 16 (API 36), `targetSdk 35`  
-**APK firmado:** `DESPERTAR-v1.0.0-release.apk`
+**APK firmado (R8, 2.8 MB):** [`DESPERTAR-v1.0.0-release.apk`](https://raw.githubusercontent.com/launcheripone-droid/DESPERTAR-Game-Turbo/main/releases/DESPERTAR-v1.0.0-release.apk)
+
+## Descarga directa (Android / HONOR 400 Lite)
+
+- **Descarga inmediata (sin iniciar sesión):** https://raw.githubusercontent.com/launcheripone-droid/DESPERTAR-Game-Turbo/main/releases/DESPERTAR-v1.0.0-release.apk
+- **Página del archivo en GitHub:** https://github.com/launcheripone-droid/DESPERTAR-Game-Turbo/blob/main/releases/DESPERTAR-v1.0.0-release.apk
+- **SHA-256:** `d9232cc14f1686c01999b103f818db8f3c035ad4e0f91ecc5b3c9459e8c9d2a1`
 
 DESPERTAR es un **centro de control gamer flotante universal** en Kotlin (no es despertador, alarma, reloj ni launcher).
 
