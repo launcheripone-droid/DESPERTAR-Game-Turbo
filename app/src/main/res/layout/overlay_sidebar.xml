@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sidebarOuterContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <!-- OUTER NARROW ICON RAIL (matches reference image) -->
+    <com.despertar.gameturbo.ui.views.CyberFrameLayout
+        android:id="@+id/railFrame"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="-4dp"
+        android:paddingStart="6dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="6dp"
+        android:paddingBottom="14dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/railBtnProfiles"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_marginBottom="10dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Perfiles"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_gamepad"
+                android:tint="@color/lavender_crisp" />
+
+            <ImageButton
+                android:id="@+id/railBtnPerf"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_rail_icon_active"
+                android:contentDescription="Rendimiento"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_rocket"
+                android:tint="@color/text_primary" />
+
+            <ImageButton
+                android:id="@+id/railBtnPopup"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_marginBottom="10dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Ventanas Emergentes"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_popup_window"
+                android:tint="@color/lavender_crisp" />
+
+            <ImageButton
+                android:id="@+id/railBtnFocus"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_marginBottom="10dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Modo Concentración"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_bell"
+                android:tint="@color/lavender_crisp" />
+
+            <ImageButton
+                android:id="@+id/railBtnPower"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Cerrar barra"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_power"
+                android:tint="@color/lavender_crisp" />
+
+        </LinearLayout>
+    </com.despertar.gameturbo.ui.views.CyberFrameLayout>
+
+    <!-- MAIN CYBERPUNK SIDEBAR PANEL -->
+    <com.despertar.gameturbo.ui.views.CyberFrameLayout
+        android:id="@+id/mainPanelFrame"
+        android:layout_width="256dp"
+        android:layout_height="wrap_content"
+        android:paddingStart="12dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- HEADER ROW: gear + close + logo -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageButton
+                    android:id="@+id/btnBackMenu"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_alignParentStart="true"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="Volver"
+                    android:padding="4dp"
+                    android:src="@drawable/ic_back"
+                    android:tint="@color/lavender_crisp"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/btnHeaderSettings"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:background="@android:color/transparent"
+                        android:contentDescription="Ajustes Generales"
+                        android:padding="4dp"
+                        android:src="@drawable/ic_settings"
+                        android:tint="@color/lavender_crisp" />
+
+                    <ImageButton
+                        android:id="@+id/btnHeaderClose"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_marginStart="2dp"
+                        android:background="@android:color/transparent"
+                        android:contentDescription="Ocultar"
+                        android:padding="5dp"
+                        android:src="@drawable/ic_close"
+                        android:tint="@color/text_secondary" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingTop="2dp">
+
+                    <ImageView
+                        android:id="@+id/sidebarLogo"
+                        android:layout_width="54dp"
+                        android:layout_height="54dp"
+                        android:contentDescription="@string/app_name"
+                        android:src="@drawable/logo_despertar_emblem" />
+
+                    <TextView
+                        android:id="@+id/sidebarBrandTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="-2dp"
+                        android:letterSpacing="0.14"
+                        android:text="@string/app_name"
+                        android:textColor="@color/text_primary"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/sidebarBrandSubtitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.22"
+                        android:text="@string/app_subtitle"
+                        android:textColor="@color/purple_bright"
+                        android:textSize="9sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="7dp"
+                android:layout_marginBottom="7dp"
+                android:background="#44A855F7" />
+
+            <!-- SCROLLABLE MENU / SUBPANEL AREA -->
+            <ScrollView
+                android:id="@+id/sidebarScroll"
+                android:layout_width="match_parent"
+                android:layout_height="310dp"
+                android:fadingEdgeLength="14dp"
+                android:requiresFadingEdge="vertical"
+                android:scrollbars="none">
+
+                <FrameLayout
+                    android:id="@+id/sidebarContentHost"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!-- CATEGORY MENU LIST -->
+                    <LinearLayout
+                        android:id="@+id/sidebarCategoryList"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical" />
+
+                    <!-- ACTIVE SUBPANEL CONTAINER -->
+                    <LinearLayout
+                        android:id="@+id/sidebarSubpanelContainer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingBottom="6dp"
+                        android:visibility="gone" />
+                </FrameLayout>
+            </ScrollView>
+
+            <!-- BOTTOM TELEMETRY FOOTER (matches reference image) -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="6dp"
+                android:background="#44A855F7" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginEnd="6dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_pulse" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="FPS"
+                        android:textColor="@color/purple_bright"
+                        android:textSize="9sp" />
+
+                    <TextView
+                        android:id="@+id/footerFpsValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="N/D"
+                        android:textColor="@color/magenta_glow"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Temp."
+                        android:textColor="@color/text_muted"
+                        android:textSize="9sp" />
+
+                    <TextView
+                        android:id="@+id/footerTempValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--°C"
+                        android:textColor="@color/text_primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Red"
+                        android:textColor="@color/accent_green"
+                        android:textSize="9sp" />
+
+                    <TextView
+                        android:id="@+id/footerPingValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--ms"
+                        android:textColor="@color/accent_green"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </com.despertar.gameturbo.ui.views.CyberFrameLayout>
+
+    <!-- PROTRUDING COLLAPSE HANDLE TAB -->
+    <FrameLayout
+        android:id="@+id/sidebarCollapseTab"
+        android:layout_width="24dp"
+        android:layout_height="56dp"
+        android:layout_marginStart="-4dp"
+        android:background="@drawable/bg_handle_tab"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/sidebarCollapseIcon"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_gravity="center"
+            android:contentDescription="Ocultar barra"
+            android:src="@drawable/ic_double_chevron_left"
+            android:tint="@color/lavender_crisp" />
+    </FrameLayout>
+
+</LinearLayout>

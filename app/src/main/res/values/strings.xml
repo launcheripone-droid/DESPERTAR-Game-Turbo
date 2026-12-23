@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DESPERTAR</string>
+    <string name="app_subtitle">GAME TURBO</string>
+    <string name="app_slogan">AWAKEN YOUR POWER.</string>
+    <string name="accessibility_service_label">DESPERTAR • Captura Rápida</string>
+    <string name="accessibility_service_description">Se utiliza únicamente para tomar capturas de pantalla instantáneas cuando el usuario pulsa Captura en Herramientas Rápidas. No lee ni recopila contenido de pantalla.</string>
+    <string name="notification_listener_label">DESPERTAR • Modo Concentración</string>
+</resources>

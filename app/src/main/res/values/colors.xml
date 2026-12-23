@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep_black">#05030A</color>
+    <color name="bg_panel_dark">#E60B0617</color>
+    <color name="bg_card_dark">#CC120A24</color>
+    <color name="bg_card_elevated">#E01A0E33</color>
+    <color name="bg_rail_dark">#EB080412</color>
+
+    <color name="purple_neon">#A855F7</color>
+    <color name="purple_bright">#C084FC</color>
+    <color name="purple_electric">#9333EA</color>
+    <color name="purple_deep">#581C87</color>
+    <color name="magenta_glow">#E879F9</color>
+    <color name="lavender_crisp">#F3E8FF</color>
+
+    <color name="stroke_subtle">#447E22CE</color>
+    <color name="stroke_bright">#CCA855F7</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#C4B5FD</color>
+    <color name="text_muted">#8B7AA8</color>
+
+    <color name="accent_green">#4ADE80</color>
+    <color name="accent_amber">#FBBF24</color>
+    <color name="accent_red">#FB7185</color>
+    <color name="accent_cyan">#38BDF8</color>
+</resources>

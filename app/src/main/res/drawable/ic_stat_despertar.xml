@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Crown -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M8,6.5L7,3.5l3,1.5L12,2.5l2,2.5l3,-1.5l-1,3z"/>
+    <!-- D monogram -->
+    <path android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M5,8h8c4.5,0 6.5,3 5.5,7.2C17.6,19 14.5,21.5 9.8,21.5H4.2L6.8,10.5H5zM10.2,11.2l-1.6,7.1h1.5c2.5,0 4.1,-1.4 4.7,-3.9 0.5,-2.1 -0.5,-3.2 -2.6,-3.2z"/>
+</vector>
